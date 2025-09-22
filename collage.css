@@ -1,0 +1,60 @@
+body {
+    background-color: grey;
+}
+.header {
+    text-align: center;
+    border: 5px outset black;
+    background-color: lightslategray;
+    margin-top: 50px;
+}
+div.mycontainer {
+  width:100%;
+  overflow:auto;
+}
+div.mycontainer div {
+  width:33%;  
+  float:left;
+}
+#upennimage {
+    border-radius: 90%;
+    width: 150px;
+    height: 150px;
+}
+div.mycontainer2 {
+    width:100%;
+    overflow:auto;
+}
+div.mycontainer2 div {
+    width:33%;
+    float:left;
+}
+#drexelimage {
+    border-radius: 90%;
+    width: 150px;
+    height: 150px;
+}
+body {
+    margin: 0;
+}
+.navbarcollage {
+  overflow: hidden;
+  background-color: #333;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+.navbarcollage a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.navbarcollage a:hover {
+  background: #ddd;
+  color: black;
+}
